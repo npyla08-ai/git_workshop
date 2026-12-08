@@ -1,0 +1,9 @@
+OPTIONAL: narration to record and add to the start/end of the video
+
+INTRO (about 20 seconds, show the 12 commands as 3 groups)
+"Welcome! By the end of this workshop you will be able to save versions of your work with Git, try ideas on branches, fix a merge conflict, and share your work with classmates. We will learn 12 commands in three parts: on your laptop, branches, and sharing. When a question appears, pause, think, and answer before the clock ends. Ready? Let's begin."
+
+RECAP (about 60 seconds, show the journey: desk -> tray -> album -> class server -> back)
+"Let's put it all together. You edit on your desk. git status and git diff show what changed. git add puts a version in the tray. git commit saves it in your local history, and git log lets you browse it. git branch and git switch let you try ideas safely, and git merge brings them together. git push sends your commits to the class server, and git pull brings your classmates' work back to you. Before you go: set your name and email once with git config, and use git restore when you make a mistake. Download the cheat sheet, and practice every command in a folder of your own. Good luck!"
+
+NOTE: the video shows ONE notes file at the start, but the on-screen caption and narration say "two notes files". Re-render that line as "your notes" if you re-export the video.
